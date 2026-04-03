@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Saklar Lampu</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 40px;
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        img {
+            width: 200px;
+            margin-top: 20px;
+        }
+        button {
+            margin: 10px;
+            padding: 8px 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>SAKLAR LAMPU</h1>
+
+    <!-- Gambar Lampu -->
+    <img id="lamp" src="WhatsApp Image2222.jpeg">
+
+    <br>
+
+    <!-- Tombol -->
+    <button onclick="nyalakan()">Nyalakan Lampu</button>
+    <button onclick="matikan()">Matikan Lampu</button>
+
+    <script>
+        function nyalakan() {
+            document.getElementById("lamp").src = "WhatsApp Image1111.jpeg";
+        }
+
+        function matikan() {
+            document.getElementById("lamp").src = "WhatsApp Image2222.jpeg";
+        }
+    </script>
+
+</body>
+</html>
